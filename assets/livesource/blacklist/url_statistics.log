@@ -1,6 +1,6 @@
 # 完整检测统计日志
-# 生成时间: 20261214 19:21:35
-===== 检测开始: 20261214 16:54:58 =====
+# 生成时间: 20261214 19:31:46
+===== 检测开始: 20261214 16:59:38 =====
 处理远程URL: https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/full.txt
 远程订阅统计: 9846,https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/full.txt
 处理远程URL: https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/result.txt
@@ -12,8 +12,8 @@
 去$后行数: 83665
 去重后行数: 80540
 并发线程数: 30
-检测结果: 成功9048条, 失败71488条
+检测结果: 成功9102条, 失败71434条
 结果文件保存: /home/runner/work/core/core/assets/livesource/blacklist/whitelist_auto.txt, /home/runner/work/core/core/assets/livesource/blacklist/whitelist_auto_tv.txt, /home/runner/work/core/core/assets/livesource/blacklist/blacklist_auto.txt
-历史记录保存: /home/runner/work/core/core/assets/livesource/blacklist/history/blacklist/20261214_19_21_35_whitelist_auto.txt, /home/runner/work/core/core/assets/livesource/blacklist/history/blacklist/20261214_19_21_35_blacklist_auto.txt
-执行时间: 146分37秒 (开始: 20261214_16_54_58, 结束: 20261214_19_21_35)
-故障主机统计保存: /home/runner/work/core/core/assets/livesource/blacklist/blackhost/20261214_19_21_35_blackhost_count.txt
+历史记录保存: /home/runner/work/core/core/assets/livesource/blacklist/history/blacklist/20261214_19_31_46_whitelist_auto.txt, /home/runner/work/core/core/assets/livesource/blacklist/history/blacklist/20261214_19_31_46_blacklist_auto.txt
+执行时间: 152分7秒 (开始: 20261214_16_59_38, 结束: 20261214_19_31_46)
+故障主机统计保存: /home/runner/work/core/core/assets/livesource/blacklist/blackhost/20261214_19_31_46_blackhost_count.txt
